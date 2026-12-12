@@ -1,30 +1,49 @@
 ---
 title: Home
-description: A Thousand Sails is a single-player game of sailing, trade and exploration set in 1577. Lead your fleet from Lisbon to Nagasaki.
+description: Get A Thousand Sails on Google Play. Trade across 116 ports, explore uncharted coasts and lead your fleet in 1577. Play offline in Europe for free.
 ---
-<div class="hero"><img src="{{root}}img/feature.jpg" srcset="{{root}}img/feature-512.jpg 512w, {{root}}img/feature.jpg 1024w" sizes="100vw" width="1024" height="500" alt="A carrack under full sail leaving a Mediterranean harbour at sunset"></div>
-<section class="wrap intro">
-  <h1>{{app}}</h1>
-  <p class="tag">{{tagline}}</p>
-  <p class="lead">It is 1577. From Lisbon to Nagasaki, lead your fleet across the seas to trade, explore and fight.</p>
-  <div class="cta">
-    <span class="button" aria-disabled="true">Coming soon to Google Play and the App Store</span>
-    <small>Android, iPhone and iPad · English, 简体中文, 日本語</small>
+<section class="hero">
+  <img class="harbour" src="{{root}}img/feature.jpg" srcset="{{root}}img/feature-512.jpg 512w, {{root}}img/feature.jpg 1024w" sizes="100vw" width="1024" height="500" alt="A carrack under full sail leaving a Mediterranean harbour at sunset">
+  <div class="wrap">
+    <div class="intro">
+      <h1><img src="{{root}}img/title-{{lang}}.webp" width="1280" height="471" alt="{{app}}"></h1>
+      <p class="tag">{{tagline}}</p>
+      <p class="lead">Set sail in 1577 with a single ship. Trade spices across the Mediterranean, follow rumours of lost cities and build your own fleet.</p>
+      <a class="button" href="{{play_url}}">Get it on Google Play <span aria-hidden="true">↗</span></a>
+      <small>Coming soon to the App Store for iPhone and iPad</small>
+    </div>
   </div>
 </section>
-<section class="wrap">
+<section class="wrap update" id="update">
+  <img src="{{root}}img/zhenlu-book.webp" width="128" height="128" alt="">
+  <div>
+    <h2>What’s new in 1.1.0</h2>
+    <p>Version 1.1.0 adds Traditional Chinese and the <a href="support.html#handbook">Captain’s Handbook</a>, with 53 guides you can search from your Logbook. Lost your fleet? Retry the battle, restart from your departure port, or accept rescue with your flagship and 70% of your gold.</p>
+    <details>
+      <summary>More changes in 1.1.0</summary>
+      <ul>
+        <li>After a victory, your crews recover cargo from lost ships first. Captured goods go into the space left in your holds.</li>
+        <li>Named treasure missions show the actual gold reward.</li>
+        <li>In Su Xinglan’s story, you return to town after meeting Ding Yue at Quanzhou harbour.</li>
+        <li>Centred menu titles and clearer button feedback make it easier to see what you’ve selected.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+<section class="wrap game">
+  <h2>Life at sea</h2>
   <ul class="features">
-    <li><h3>Trade</h3><p>Buy low and sell high across 116 ports, from the Baltic to the Spice Islands. Every market has its own goods, gluts and shortages.</p></li>
-    <li><h3>Explore</h3><p>Chart unknown coasts and search out nearly two hundred discoveries: monuments, natural wonders, animals, plants and legends of the wider world.</p></li>
-    <li><h3>Fight</h3><p>Chase merchant fleets, fend off pirates and take on rival captains in sea battles, ship against ship.</p></li>
-    <li><h3>Command</h3><p>Buy and refit ships, hire captains and build a fleet that can cross any ocean.</p></li>
-    <li><h3>Story and free mode</h3><p>Follow a commander's story across the seas, or set out from a great port of your choice with no ending at all.</p></li>
-    <li><h3>Play anywhere</h3><p>A single-player game that runs fully offline. No account, no ads and no data collected.</p></li>
+    <li><img src="{{root}}img/trade.webp" width="56" height="56" alt=""><h3>Trade</h3><p>Buy silk in one port and sell it in another. Watch for shortages and gluts across 116 markets.</p></li>
+    <li><img src="{{root}}img/explore.webp" width="56" height="56" alt=""><h3>Explore</h3><p>Follow clues along the coast to 195 discoveries, from ruined cities to rare wildlife.</p></li>
+    <li><img src="{{root}}img/combat.webp" width="56" height="56" alt=""><h3>Sea battles and duels</h3><p>Outmanoeuvre pirates in turn-based battles or challenge their leader to a duel.</p></li>
+    <li><img src="{{root}}img/fleet.webp" width="56" height="56" alt=""><h3>Command a fleet</h3><p>Recruit captains, refit your ships and rise through the ranks to command up to ten vessels.</p></li>
+    <li><img src="{{root}}img/story.webp" width="56" height="56" alt=""><h3>Six stories</h3><p>Choose one of six commanders. Finish a first chapter to unlock Free Mode and chart your own course.</p></li>
+    <li><img src="{{root}}img/voyage.webp" width="56" height="56" alt=""><h3>Play offline</h3><p>Sail at your own pace in this single-player game. No account, no ads and no data collection.</p></li>
   </ul>
   <div class="note">
-    <p><strong>Free to start.</strong> Sail the whole of Europe's seas for free, with no time limit. One purchase opens the rest of the world.</p>
+    <p><strong>Free to start.</strong> Explore Europe’s 46 ports with three commanders and no time limit. One purchase opens 70 more ports and the other three stories. Keep sailing with your existing saves.</p>
   </div>
   <h2>Support</h2>
-  <p>Questions, bug reports or ideas? Write to <a href="mailto:{{email}}">{{email}}</a>. Please include your device model and the game's version (shown under <em>About</em> on the title screen). Answers to common questions, such as how to restore the full game on a new device, are on the <a href="support.html">support page</a>.</p>
-  <p>See also our <a href="privacy.html">privacy policy</a>, <a href="terms.html">terms of service</a> and how to <a href="delete-data.html">delete your data</a>.</p>
+  <p>Find help with languages, saves and purchases on the <a href="support.html">support page</a>, or email <a href="mailto:{{email}}">{{email}}</a>. Include your device model and the version shown at the bottom of <em>Settings</em>.</p>
+  <p>See our <a href="privacy.html">privacy policy</a>, <a href="terms.html">terms of service</a> and instructions for <a href="delete-data.html">deleting your data</a>.</p>
 </section>
