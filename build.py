@@ -64,6 +64,7 @@ def main() -> None:
     for lang in langs:
         words = i18n[lang]
         values = {**site, **{k: v for k, v in words.items() if isinstance(v, str)},
+                  'short_name': words.get('short_name', words['name']),
                   'updated_long': long_date(site['updated'], lang)}
         # Only the root 404 is served (for every missing path), so its links are absolute.
         for page in PAGES + (['404'] if lang == langs[0] else []):

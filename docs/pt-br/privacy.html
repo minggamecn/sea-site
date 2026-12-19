@@ -30,14 +30,26 @@
       <img src="../img/icon-96.png" width="40" height="40" alt="">
       <span>Mil Velas</span>
     </a>
-    <nav class="nav" aria-label="Mil Velas">
+    <nav class="nav" aria-label="Menu">
 <a href="../pt-br/">Início</a>
 <a href="../pt-br/support.html">Suporte</a>
 <a href="../pt-br/privacy.html" aria-current="page">Privacidade</a>
 <a href="../pt-br/terms.html">Termos</a>
 <a href="../pt-br/delete-data.html">Excluir dados</a>
     </nav>
-    <nav class="langs" aria-label="Idioma">
+    <details class="dropdown language" name="header">
+      <summary aria-label="Idioma · Português (Brasil)" title="Idioma">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+          <path d="M2 12h20"/>
+        </svg>
+        <span>Português</span>
+        <svg class="chevron" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="m4 6 4 4 4-4"/>
+        </svg>
+      </summary>
+      <nav aria-label="Idioma">
 <a href="../privacy.html" hreflang="en" lang="en">English</a>
 <a href="../zh/privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -45,7 +57,22 @@
 <a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a>
 <a href="../es/privacy.html" hreflang="es" lang="es">Español</a>
 <a href="../pt-br/privacy.html" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português (Brasil)</a>
-    </nav>
+      </nav>
+    </details>
+    <details class="dropdown mobile-nav" name="header">
+      <summary aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </summary>
+      <nav aria-label="Menu">
+<a href="../pt-br/">Início</a>
+<a href="../pt-br/support.html">Suporte</a>
+<a href="../pt-br/privacy.html" aria-current="page">Privacidade</a>
+<a href="../pt-br/terms.html">Termos</a>
+<a href="../pt-br/delete-data.html">Excluir dados</a>
+      </nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -112,5 +139,21 @@
     </nav>
   </div>
 </footer>
+<script>
+  function dismissOutside(event) {
+    const open = document.querySelector('.dropdown[open]');
+    if (open && !open.contains(event.target)) open.open = false;
+  }
+  document.addEventListener('click', dismissOutside);
+  document.addEventListener('focusin', dismissOutside);
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const open = document.querySelector('.dropdown[open]');
+    if (open) {
+      open.open = false;
+      open.querySelector('summary').focus();
+    }
+  });
+</script>
 </body>
 </html>

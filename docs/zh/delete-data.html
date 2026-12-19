@@ -30,14 +30,26 @@
       <img src="../img/icon-96.png" width="40" height="40" alt="">
       <span>万里千帆</span>
     </a>
-    <nav class="nav" aria-label="万里千帆">
+    <nav class="nav" aria-label="菜单">
 <a href="../zh/">首页</a>
 <a href="../zh/support.html">支持</a>
 <a href="../zh/privacy.html">隐私政策</a>
 <a href="../zh/terms.html">服务条款</a>
 <a href="../zh/delete-data.html" aria-current="page">删除数据</a>
     </nav>
-    <nav class="langs" aria-label="语言">
+    <details class="dropdown language" name="header">
+      <summary aria-label="语言 · 简体中文" title="语言">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+          <path d="M2 12h20"/>
+        </svg>
+        <span>简体中文</span>
+        <svg class="chevron" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="m4 6 4 4 4-4"/>
+        </svg>
+      </summary>
+      <nav aria-label="语言">
 <a href="../delete-data.html" hreflang="en" lang="en">English</a>
 <a href="../zh/delete-data.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a>
 <a href="../zh-hant/delete-data.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -45,7 +57,22 @@
 <a href="../ko/delete-data.html" hreflang="ko" lang="ko">한국어</a>
 <a href="../es/delete-data.html" hreflang="es" lang="es">Español</a>
 <a href="../pt-br/delete-data.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
-    </nav>
+      </nav>
+    </details>
+    <details class="dropdown mobile-nav" name="header">
+      <summary aria-label="菜单">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg>
+      </summary>
+      <nav aria-label="菜单">
+<a href="../zh/">首页</a>
+<a href="../zh/support.html">支持</a>
+<a href="../zh/privacy.html">隐私政策</a>
+<a href="../zh/terms.html">服务条款</a>
+<a href="../zh/delete-data.html" aria-current="page">删除数据</a>
+      </nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -122,5 +149,21 @@
     </nav>
   </div>
 </footer>
+<script>
+  function dismissOutside(event) {
+    const open = document.querySelector('.dropdown[open]');
+    if (open && !open.contains(event.target)) open.open = false;
+  }
+  document.addEventListener('click', dismissOutside);
+  document.addEventListener('focusin', dismissOutside);
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    const open = document.querySelector('.dropdown[open]');
+    if (open) {
+      open.open = false;
+      open.querySelector('summary').focus();
+    }
+  });
+</script>
 </body>
 </html>
