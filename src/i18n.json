@@ -42,5 +42,38 @@
     "languages": "言語",
     "skip": "本文へ移動",
     "updated_label": "最終更新日"
+  },
+  "ko": {
+    "dir": "ko",
+    "name": "한국어",
+    "app": "천 개의 돛",
+    "tagline": "교역 · 탐험 · 정복",
+    "nav": { "index": "홈", "support": "고객 지원", "privacy": "개인정보 처리방침", "terms": "이용약관", "delete-data": "데이터 삭제" },
+    "contact": "문의",
+    "languages": "언어",
+    "skip": "본문 바로가기",
+    "updated_label": "최종 수정일"
+  },
+  "es": {
+    "dir": "es",
+    "name": "Español",
+    "app": "Mil Velas",
+    "tagline": "Comercia · Explora · Conquista",
+    "nav": { "index": "Inicio", "support": "Ayuda", "privacy": "Privacidad", "terms": "Condiciones", "delete-data": "Borrar datos" },
+    "contact": "Contacto",
+    "languages": "Idioma",
+    "skip": "Ir al contenido",
+    "updated_label": "Última actualización"
+  },
+  "pt-BR": {
+    "dir": "pt-br",
+    "name": "Português (Brasil)",
+    "app": "Mil Velas",
+    "tagline": "Negocie · Explore · Conquiste",
+    "nav": { "index": "Início", "support": "Suporte", "privacy": "Privacidade", "terms": "Termos", "delete-data": "Excluir dados" },
+    "contact": "Contato",
+    "languages": "Idioma",
+    "skip": "Ir para o conteúdo",
+    "updated_label": "Última atualização"
   }
 }

@@ -1,6 +1,6 @@
 # A Thousand Sails · website
 
-The public website of **A Thousand Sails / 万里千帆 / 萬里千帆** (`com.mz.wlqf`) includes the home
+The public website of **A Thousand Sails / 万里千帆 / 萬里千帆 / 천 개의 돛** (`com.mz.wlqf`) includes the home
 page and the pages Google Play and the App Store ask for. Android players can
 [get the game on Google Play](https://play.google.com/store/apps/details?id=com.mz.wlqf).
 The iPhone and iPad version is listed as coming soon.
@@ -13,7 +13,7 @@ The iPhone and iPad version is listed as coming soon.
 | Terms of service | `/terms.html` | (linked from the home page) | (linked from the home page) |
 | Delete your data | `/delete-data.html` | Data safety › data deletion | |
 
-English is at the site root. 简体中文 uses `/zh/`, 繁體中文 uses `/zh-hant/` and 日本語 uses `/ja/`.
+English is at the site root. 简体中文 uses `/zh/`, 繁體中文 uses `/zh-hant/`, 日本語 uses `/ja/`, 한국어 uses `/ko/`, Español uses `/es/`, and Português (Brasil) uses `/pt-br/`.
 
 ## Editing
 
@@ -29,7 +29,7 @@ python build.py
 * `src/<lang>/<page>.html` holds a page's text: a front block (`title`, `description`), then the
   body. `{{name}}` is replaced from the two JSON files.
 * `src/layout.html` and `src/style.css` are shared by every page.
-* `docs/img/` holds the static artwork. The four `title-<lang>.webp` files come from the game's
+* `docs/img/` holds the static artwork. The localized title files (Spanish and Brazilian Portuguese share `title-mil-velas.webp`) come from the game's
   `assets/resources/data/gfx/ui/title-screen/`. The section icons come from `gfx/log/` and
   `gfx/items/zhenlu-book.webp`.
 
@@ -37,7 +37,7 @@ The output goes to `docs/`, and `docs/` is committed: GitHub Pages serves it as 
 run the build and commit both. Do not edit `docs/*.html` by hand.
 
 For a game update, check the game's `CHANGELOG.md` and update the version notes in each
-`index.html` and any affected answers in `support.html`. When a policy changes, change all four
+`index.html` and any affected answers in `support.html`. When a policy changes, change all seven
 languages and the `updated` date in `src/site.json`. The English text governs.
 
 ## Hosting

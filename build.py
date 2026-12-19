@@ -37,6 +37,12 @@ def fill(text: str, values: dict, path: Path) -> str:
 
 def long_date(iso: str, lang: str) -> str:
     d = date.fromisoformat(iso)
+    if lang in ('es', 'pt-BR'):
+        months = ('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre' if lang == 'es'
+                  else 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro')
+        return f'{d.day} de {months.split()[d.month - 1]} de {d.year}'
+    if lang == 'ko':
+        return f'{d.year}년 {d.month}월 {d.day}일'
     if lang == 'en':
         return f'{d:%B} {d.day}, {d.year}'
     return f'{d.year}年{d.month}月{d.day}日' if lang == 'ja' else f'{d.year} 年 {d.month} 月 {d.day} 日'
