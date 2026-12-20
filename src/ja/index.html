@@ -1,6 +1,6 @@
 ---
 title: ホーム
-description: 『万里千帆』を Google Play でダウンロード。1577年の世界で116の港を巡り、交易、探検、海戦を楽しめるオフラインの一人用ゲーム。ヨーロッパの海は時間制限なしで無料です。
+description: 『万里千帆』を App Store または Google Play でダウンロード。1577年の世界で116の港を巡り、交易、探検、海戦を楽しめるオフラインの一人用ゲーム。ヨーロッパの海は時間制限なしで無料です。
 ---
 <section class="hero">
   <img class="harbour" src="{{root}}img/feature.jpg" srcset="{{root}}img/feature-512.jpg 512w, {{root}}img/feature.jpg 1024w" sizes="100vw" width="1024" height="500" alt="夕日の中、帆をいっぱいに張って地中海の港を出るキャラック船">
@@ -9,23 +9,26 @@ description: 『万里千帆』を Google Play でダウンロード。1577年�
       <h1><img src="{{root}}img/title-{{lang}}.webp" width="1280" height="474" alt="{{app}}"></h1>
       <p class="tag">{{tagline}}</p>
       <p class="lead">1577年、一隻の船で大海原へ。香辛料を積んで地中海を渡り、酒場の噂を頼りに遺跡を探し、自分だけの船団を築こう。</p>
-      <a class="button" href="{{play_url}}">Google Play で入手 <span aria-hidden="true">↗</span></a>
-      <small>iPhone・iPad 版は App Store で近日配信予定</small>
+      <div class="stores">
+        <a class="button" href="{{app_store_url}}"><span><small>iPhone・iPad</small>App Store</span> <span aria-hidden="true">↗</span></a>
+        <a class="button" href="{{play_url}}"><span><small>Android</small>Google Play</span> <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </div>
 </section>
 <section class="wrap update" id="update">
   <img src="{{root}}img/zhenlu-book.webp" width="128" height="128" alt="">
   <div>
-    <h2>バージョン 1.1.0 の新機能</h2>
-    <p>繁体字中国語に対応しました。航海日誌から<a href="support.html#handbook">航海手引書</a>を開くと、53本のガイドを検索できます。艦隊が全滅したときは、海戦に再挑戦するか、出航からやり直すか、旗艦と金貨の7割を残して救助を受けるかを選べます。</p>
+    <h2>最新情報</h2>
+    <p><strong>『{{app}}』</strong>の iPhone・iPad 版（{{app_store_version}}）を App Store で配信開始しました。Android 版（{{play_version}}）では韓国語、スペイン語、ポルトガル語（ブラジル）に対応しました。<em>設定 → 言語</em>で切り替えられます。</p>
     <details>
-      <summary>1.1.0 のその他の変更点</summary>
+      <summary>iOS 版と Android 版のその他の変更点</summary>
       <ul>
-        <li>海戦に勝つと、失った船の積荷を先に回収し、残りの船倉に鹵獲品を積み込みます。</li>
-        <li>名宝の任務で、実際に受け取れる金貨の額を表示します。</li>
-        <li>蘇星瀾の物語で、泉州の港で丁月に会った後、町に戻るようになりました。</li>
-        <li>メニューの見出しを中央に揃え、ボタンを選んだときや押したときの表示を見やすくしました。</li>
+        <li>航海日誌から<a href="support.html#handbook">航海手引書</a>を開くと、港での商業投資や工業投資の方法など、75項目を検索できます。</li>
+        <li>海図の下にある海域名をタップすると、海域一覧を開閉できます。次回も開閉状態が保たれます。海図を上下に動かすと、南の港も見られます。</li>
+        <li>物語で海域を守る敵艦隊と再戦する際、前の戦いの損傷が残ります。損傷は日ごとに回復し、沈めた船や拿捕した船は戻りません。</li>
+        <li>言語を切り替えると、以前のセーブデータでも航海日誌や手紙、セーブ画面の情報が選んだ言語で表示されます。</li>
+        <li>Android 版では決闘や出航の動きが滑らかになりました。ラウラの物語で商館を共同で開く際、選択肢に必要な出資額（金貨1万枚）が表示されます。</li>
       </ul>
     </details>
   </div>

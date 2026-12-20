@@ -1,9 +1,9 @@
 # A Thousand Sails · website
 
 The public website of **A Thousand Sails / 万里千帆 / 萬里千帆 / 천 개의 돛** (`com.mz.wlqf`) includes the home
-page and the pages Google Play and the App Store ask for. Android players can
-[get the game on Google Play](https://play.google.com/store/apps/details?id=com.mz.wlqf).
-The iPhone and iPad version is listed as coming soon.
+page and the pages Google Play and the App Store ask for. Get the game on the
+[App Store for iPhone and iPad](https://apps.apple.com/us/app/a-thousand-sails/id6834977822)
+or [Google Play for Android](https://play.google.com/store/apps/details?id=com.mz.wlqf).
 
 | Page | English | Used in Play Console for | Used in App Store Connect for |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ python build.py
 ```
 
 * `src/site.json` holds the contact email, developer name, site address, the policies' "last updated"
-  date and the Google Play URL used on every home and support page.
+  date and the download URL and live game version for each store.
 * `src/i18n.json` holds the menu words of each language.
 * `src/<lang>/<page>.html` holds a page's text: a front block (`title`, `description`), then the
   body. `{{name}}` is replaced from the two JSON files.
@@ -36,8 +36,9 @@ python build.py
 The output goes to `docs/`, and `docs/` is committed: GitHub Pages serves it as is. Change `src/`,
 run the build and commit both. Do not edit `docs/*.html` by hand.
 
-For a game update, check the game's `CHANGELOG.md` and update the version notes in each
-`index.html` and any affected answers in `support.html`. When a policy changes, change all seven
+For a game update, check each store's live version and the game's `CHANGELOG.md`.
+Update the versions in `src/site.json`, the notes in each `index.html` and any affected
+answers in `support.html`. When a policy changes, change all seven
 languages and the `updated` date in `src/site.json`. The English text governs.
 
 ## Hosting

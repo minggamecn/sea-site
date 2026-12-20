@@ -1,6 +1,6 @@
 ---
 title: Inicio
-description: Descarga Mil Velas en Google Play. Comercia en 116 puertos, explora costas desconocidas y dirige tu flota en 1577. Navega por Europa gratis y sin conexión.
+description: Descarga Mil Velas en el App Store o en Google Play. Comercia en 116 puertos, explora costas desconocidas y dirige tu flota en 1577. Navega por Europa gratis y sin conexión.
 ---
 <section class="hero">
   <img class="harbour" src="{{root}}img/feature.jpg" srcset="{{root}}img/feature-512.jpg 512w, {{root}}img/feature.jpg 1024w" sizes="100vw" width="1024" height="500" alt="Una carraca sale a toda vela de un puerto mediterráneo al atardecer">
@@ -9,23 +9,26 @@ description: Descarga Mil Velas en Google Play. Comercia en 116 puertos, explora
       <h1><img src="{{root}}img/title-mil-velas.webp" width="1280" height="462" alt="{{app}}"></h1>
       <p class="tag">{{tagline}}</p>
       <p class="lead">Zarpa en 1577 con un solo barco. Comercia con especias por el Mediterráneo, sigue rumores de ciudades perdidas y reúne tu propia flota.</p>
-      <a class="button" href="{{play_url}}">Descargar en Google Play <span aria-hidden="true">↗</span></a>
-      <small>Próximamente en el App Store para iPhone y iPad</small>
+      <div class="stores">
+        <a class="button" href="{{app_store_url}}"><span><small>iPhone y iPad</small>App Store</span> <span aria-hidden="true">↗</span></a>
+        <a class="button" href="{{play_url}}"><span><small>Android</small>Google Play</span> <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </div>
 </section>
 <section class="wrap update" id="update">
   <img src="{{root}}img/zhenlu-book.webp" width="128" height="128" alt="">
   <div>
-    <h2>Novedades de la versión 1.1.0</h2>
-    <p>La versión 1.1.0 añade el chino tradicional y el <a href="support.html#handbook">Manual del capitán</a>, con 53 guías que puedes buscar en el diario. ¿Perdiste tu flota? Vuelve a librar la batalla, regresa al puerto de partida o acepta el rescate con tu nave capitana y el 70% de tu oro.</p>
+    <h2>Novedades</h2>
+    <p><strong>{{app}}</strong> ya está en el App Store para iPhone y iPad (versión {{app_store_version}}). En Android, la versión {{play_version}} añade español, coreano y portugués de Brasil. Elige tu idioma en <em>Ajustes → Idioma</em>.</p>
     <details>
-      <summary>Otros cambios en la versión 1.1.0</summary>
+      <summary>Otros cambios en iOS y Android</summary>
       <ul>
-        <li>Tras una victoria, la tripulación recupera primero la carga de tus barcos perdidos. El botín ocupa el espacio restante.</li>
-        <li>Las misiones de búsqueda de tesoros concretos muestran la recompensa exacta en oro.</li>
-        <li>En la historia de Su Xinglan, vuelves a la ciudad tras encontrarte con Ding Yue en el puerto de Quanzhou.</li>
-        <li>Los títulos centrados y los botones que resaltan al tocarlos facilitan la navegación por los menús.</li>
+        <li>Consulta los 75 temas del <a href="support.html#handbook">Manual del capitán</a>. Descubre cómo invertir en el comercio y la industria de un puerto.</li>
+        <li>Toca el nombre de la zona en la carta náutica para ocultar o mostrar la lista de zonas. La carta recuerda tu elección. Arrastra el mapa para ver los puertos del sur.</li>
+        <li>Las flotas enemigas que custodian lugares de la historia conservan los daños entre batallas. Los barcos que sobreviven se reparan un poco cada día. Los que hundes o capturas no vuelven.</li>
+        <li>Cuando cambias de idioma, el diario, las cartas y los datos de las partidas guardadas se muestran en el idioma elegido, incluso en partidas antiguas.</li>
+        <li>En Android, los duelos y las salidas del puerto son más fluidos. Las respuestas en la taberna se adaptan a tu personaje y tus barcos conservan el nombre que les diste, aunque coincida con el de un lugar.</li>
       </ul>
     </details>
   </div>
